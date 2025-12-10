@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="navbar">
+    <h2>
+        <a href="#home">Home</a> |
+        <a href="#about">About Me</a> |
+        <a href="#contact">Message Me</a>
+    </h2>
+</header>
+
+<button id="themeBtn">Toggle Dark Mode</button>
+
+<section id="main-content">
+    <div class="left-column">
+
+        <div id="home" class="profile-section">
+            <img src="valdez.jpg" alt="Profile Image" class="profile-img">
+            <h2 class="name">Yann Alfonso V. Valdez</h2>
+            <p class="job-title">BSIT Student at NU Fairview</p>
+            <button id="editJobBtn">Edit Job Title</button>
+        </div>
+
+        <div class="contact-section">
+            <h3>Contact</h3>
+            <p><strong>Email:</strong> user022005yann@gmail.com</p>
+            <p><strong>Phone:</strong> 09765175912</p>
+        </div>
+
+        <div class="skills-section">
+            <button id="toggleSkillsBtn">Hide Skills</button>
+               <button id="showSkillsBtn" style="display: none;">Show Skills</button>
+            <h3>Skills</h3>
+            <dl>
+                <dt>Sports</dt>
+                <dd>Basketball</dd>
+                <dd>Billiards</dd>
+                <dd>Boxing</dd>
+
+                <dt>Gaming Skills</dt>
+                <dd>Strategic thinking</dd>
+                <dd>Team communication (especially in multiplayer games)</dd>
+                <dd>Problem-solving</dd>
+                <dd>Quick decision-making</dd>
+            </dl>
+        </div>
+
+    </div>
+
+    <div class="right-column">
+
+        <div id="about" class="about-section">
+            <h2>About Me</h2>
+            <p>
+                Hi! I'm <strong>Yann Alfonso V. Valdez</strong>, a 20-year-old BSIT student from NU Fairview.
+                I love learning about technology, creating things on the computer, and discovering new ways to solve problems.
+                I'm always excited to try new projects, improve my skills, and grow as a future IT professional.
+                <br><br>
+                Aside from academics, I also enjoy playing computer games, which has helped me
+                develop strong strategic thinking, teamwork, and quick decision-making skills.
+                <br><br>
+                As I continue my journey in BSIT, I aim to expand my knowledge in programming,
+                web development, and other areas of technology. I want to challenge myself with
+                new opportunities, work with different people, and build projects that will help
+                me grow both personally and professionally. I'm excited for the future and I'm
+                determined to become someone who can contribute positively to the world of
+                technology.
+            </p>
+        </div>
+
+         <div class="quote-section">
+        <h3>Motivational Quote</h3>
+        <p id="quoteDisplay">Click the button for a new quote!</p>
+        <button id="newQuoteBtn">New Quote</button>
+    </div>
+
+        <div id="contact" class="message-section">
+    <h2>Message Me</h2>
+    <form id="messageForm" class="message-form" action="submit" method="post">
+        <p>
+            Name:<br>
+            <input type="text" id="nameField" name="name">
+        </p>
+
+        <p>
+            Email:<br>
+            <input type="email" id="emailField" name="email">
+        </p>
+
+        <p>
+            Message:<br>
+            <textarea id="msgBox" maxlength="200" rows="4" placeholder="Your message here..."></textarea>
+        </p>
+
+        <p>Characters left: <span id="counter">200</span></p>
+
+        <p>
+            <input type="submit" value="Send">
+        </p>
+    </form>
+</div>
+
+    </div>
+</section>
+
+<footer>
+    <p><strong>WebProg - Web Programming 2025</strong></p>
+    <p>Today’s Date: <span id="dateDisplay"></span></p>
+</footer>
+
+</body>
+</html>
+
